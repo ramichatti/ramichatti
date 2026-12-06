@@ -43,19 +43,15 @@
 <img src="./assets/h-experience.svg" alt="02 / Experience" width="100%"/>
 <img src="./assets/experience.svg" alt="Six internships from 2023 to 2026 and certifications" width="100%"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-stack.svg" alt="03 / Tech stack" width="100%"/>
 <img src="./assets/stack.svg" alt="Data engineering, BI, AI/ML and build tools" width="100%"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-signal.svg" alt="04 / GitHub signal" width="100%"/>
 <img src="./assets/signal.svg" alt="Languages and GitHub activity" width="100%"/>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ramichatti&theme=tokyonight&hide_border=true&background=0A0F1C&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak" width="100%"/>
-</p>
 
 <br/>
 
