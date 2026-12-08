@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub><code>NOW</code> Mini ERP with an integrated BI module &nbsp;·&nbsp; <code>FOCUS</code> Data Engineering · BI · applied AI &nbsp;·&nbsp; <code>BASE</code> Tunisia</sub>
+  <sub><code>NOW</code> Mini-ERP with an integrated BI module &nbsp;·&nbsp; <code>FOCUS</code> Data Engineering · BI · applied AI &nbsp;·&nbsp; <code>BASE</code> Tunisia</sub>
 </p>
 
 <br/>
